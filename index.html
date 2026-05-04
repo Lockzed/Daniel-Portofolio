@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Pardede | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav class="container nav-wrapper">
+            <div class="logo">Daniel.</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#projects">Work</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                <span class="icon">🌞</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section">
+            <div class="container hero-content fade-in-up">
+                <p class="hero-tag">Business Information Technology</p>
+                <h1 class="huge-text">
+                    Technology should<br>
+                    drive <span class="highlight">business.</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Hi, I'm Daniel Pardede. A fresh graduate from Bina Nusantara University, bridging the gap between complex business needs and structured, scalable solutions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">See My Work</a>
+                    <a href="mailto:danielpardede2004@gmail.com" class="btn btn-secondary">Let's Talk</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="about-section">
+            <div class="container fade-in-up">
+                <div class="about-grid">
+                    <div class="about-text-area">
+                        <h2 class="section-title">My Philosophy</h2>
+                        <p class="about-desc">
+                            I am driven to create impactful solutions that bridge technology and business. Having supported large-scale initiatives at PT Japfa Comfeed Indonesia, I excel at stakeholder communication, problem-solving, and data-driven decision-making. 
+                        </p>
+                        <p class="about-desc">
+                            I am a proactive learner committed to delivering operational efficiency and long-term professional growth within a dynamic team.
+                        </p>
+                    </div>
+                    <div class="about-skills">
+                        <h3 class="subsection-title">Core Skills</h3>
+                        <ul class="skills-list">
+                            <li>Business & System Analysis</li>
+                            <li>Problem Solving & Critical Thinking</li>
+                            <li>Diagram Design</li>
+                            <li>Coding (Java, SQL)</li>
+                            <li>UI/UX Design</li>
+                            <li>Data Analytics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUME SECTION -->
+        <section id="resume" class="resume-section">
+            <div class="container fade-in-up">
+                <div class="about-grid"> <!-- Reusing grid for side-by-side columns on desktop -->
+                    
+                    <!-- EXPERIENCE -->
+                    <div class="experience-col">
+                        <h2 class="section-title" style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 2rem;">Experience</h2>
+                        <div class="timeline" style="margin-top: 0;">
+                            <div class="timeline-item">
+                                <div class="timeline-date">2024 - Present</div>
+                                <div class="timeline-content">
+                                    <h3>Live Stream Coordinator</h3>
+                                    <p>Managing live broadcast of church services and events, ensuring high-quality video and audio streaming by setting up AV equipment and coordinating with media teams.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">Aug 2024</div>
+                                <div class="timeline-content">
+                                    <h3>Big Data Certification, Alibaba Cloud</h3>
+                                    <p>Earned ACA Big Data Certification. Deepened knowledge in Hadoop, Spark, Flink, and data visualization using Quick BI.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">Jun 2024</div>
+                                <div class="timeline-content">
+                                    <h3>Mastering Prototyping in Figma</h3>
+                                    <p>Developed strong proficiency in high-fidelity prototyping, auto-layout, and interactive user flows for user-centered design processes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- EDUCATION -->
+                    <div class="education-col">
+                        <h2 class="section-title" style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 2rem;">Education</h2>
+                        <div class="timeline" style="margin-top: 0;">
+                            <div class="timeline-item">
+                                <div class="timeline-date">2022 - Present</div>
+                                <div class="timeline-content">
+                                    <h3>Bina Nusantara University</h3>
+                                    <p>Bachelor's Degree in Business Information Technology, School of Information Systems.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-date">2019 - 2022</div>
+                                <div class="timeline-content">
+                                    <h3>SMAK Penabur Harapan Indah</h3>
+                                    <p>High School Degree, Majoring in Social Studies.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects-section">
+            <div class="container fade-in-up">
+                <h2 class="section-title">Selected Works</h2>
+                <div class="project-grid">
+                    
+                    <div class="project-card">
+                        <div class="project-tag">Business Analysis</div>
+                        <h3>Personal Data Protection (PDP)</h3>
+                        <p>Managed employee consent for personal data processing in compliance with regulations. Created clear process flows balancing compliance with usability.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-tag">Database & Java</div>
+                        <h3>Clminton Database Design</h3>
+                        <p>Integrated SQL, Java, and JavaFX to create an efficient data management platform with user authentication, CRUD, and reporting capabilities.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-tag">Machine Learning</div>
+                        <h3>Face Mask Object Detection</h3>
+                        <p>Developed a real-time mask usage identification model using YOLOv8 architecture on Google Colab for public health and security monitoring.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-tag">System Integration</div>
+                        <h3>Workday Business Analyst</h3>
+                        <p>Optimized HR processes through the Workday system. Translated operational needs into practical system solutions to improve data accuracy.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-tag">UI/UX Design</div>
+                        <h3>Seeker Mobile App</h3>
+                        <p>Designed a minimalistic mobile app combining audio/visual recognition with e-commerce integration to provide seamless product discovery.</p>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-tag">Database Design</div>
+                        <h3>Music Streaming Database</h3>
+                        <p>Designed a robust database schema (Albums, Songs, Subscriptions) and ER diagrams for a Spotify-inspired music streaming platform.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section">
+            <div class="container fade-in-up text-center">
+                <h2 class="huge-text highlight">Let's Connect.</h2>
+                <p class="contact-desc">Ready to build data-driven solutions and impactful products together?</p>
+                
+                <div class="contact-big-links">
+                    <a href="mailto:danielpardede2004@gmail.com" class="contact-link" style="font-size: clamp(1.5rem, 4vw, 3rem);">danielpardede2004@gmail.com</a>
+                    <p class="contact-phone">+62 085 15731 1895</p>
+                </div>
+
+                <div class="social-links justify-center">
+                    <a href="https://drive.google.com/file/d/1ioLAIRuXUqw97aoG_SVGAd4jC6LUIJSL/view?usp=sharing" target="_blank" class="btn btn-secondary">Download Resume</a>
+                    <a href="https://www.linkedin.com/in/daniel-baringin-pardede/" target="_blank" class="btn btn-secondary">LinkedIn Profile</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Daniel Pardede. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script>
+        // Tema Toggle (Dark / Light Mode)
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const body = document.body;
+        const icon = themeToggleBtn.querySelector('.icon');
+
+        const currentTheme = localStorage.getItem('theme');
+        if (currentTheme) {
+            body.setAttribute('data-theme', currentTheme);
+            if (currentTheme === 'light') {
+                icon.innerText = '🌙';
+            }
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            if (body.getAttribute('data-theme') === 'light') {
+                body.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'dark');
+                icon.innerText = '🌞';
+            } else {
+                body.setAttribute('data-theme', 'light');
+                localStorage.setItem('theme', 'light');
+                icon.innerText = '🌙';
+            }
+        });
+
+        // Intersection Observer untuk animasi Fade-in
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in-up').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>

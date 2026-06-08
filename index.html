@@ -31,17 +31,25 @@
         <!-- HERO SECTION -->
         <section id="home" class="hero-section">
             <div class="container hero-content fade-in-up">
-                <p class="hero-tag">Business Information Technology</p>
-                <h1 class="huge-text">
-                    Technology should<br>
-                    drive <span class="highlight">business.</span>
-                </h1>
-                <p class="hero-subtitle">
-                    Hi, I'm Daniel Pardede. A fresh graduate from Bina Nusantara University, bridging the gap between complex business needs and structured, scalable solutions.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">See My Work</a>
-                    <a href="mailto:danielpardede2004@gmail.com" class="btn btn-secondary">Let's Talk</a>
+                <div class="hero-grid" style="display: grid; grid-template-columns: 1fr; gap: 4rem; align-items: center;">
+                    <div class="hero-text-side">
+                        <p class="hero-tag">Business Information Technology</p>
+                        <h1 class="huge-text" style="font-size: clamp(3rem, 6vw, 6rem);">
+                            Technology should<br>
+                            drive <span class="highlight">business.</span>
+                        </h1>
+                        <p class="hero-subtitle">
+                            Hi, I'm Daniel Pardede. A fresh graduate from Bina Nusantara University, bridging the gap between complex business needs and structured, scalable solutions.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn btn-primary">See My Work</a>
+                            <a href="mailto:danielpardede2004@gmail.com" class="btn btn-secondary">Let's Talk</a>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-image-side" style="position: relative;">
+                        <img src="./assets/profile.jpg" alt="Daniel Pardede" style="width: 100%; max-width: 500px; height: auto; border-radius: 20px; border: 4px solid var(--text-color); box-shadow: 15px 15px 0px 0px var(--accent-color); aspect-ratio: 3/4; object-fit: cover; display: block; margin: 0 auto;">
+                    </div>
                 </div>
             </div>
         </section>
@@ -51,12 +59,12 @@
             <div class="container fade-in-up">
                 <div class="about-grid">
                     <div class="about-text-area">
-                        <h2 class="section-title">My Philosophy</h2>
+                        <h2 class="section-title">Profile Summary</h2>
                         <p class="about-desc">
-                            I am driven to create impactful solutions that bridge technology and business. Having supported large-scale initiatives at PT Japfa Comfeed Indonesia, I excel at stakeholder communication, problem-solving, and data-driven decision-making. 
+                            Results-driven Business Analyst and fresh graduate in Business Information Technology (Bina Nusantara University, 2026) with 1 year of hands-on internship experience at PT Japfa Comfeed Indonesia. Delivered measurable impact: deployed an AI-powered HR chatbot that cut response times by 65%, led a data-protection program covering 35,000+ employees, and digitalized a medical workflow that boosted efficiency by 80%.
                         </p>
                         <p class="about-desc">
-                            I am a proactive learner committed to delivering operational efficiency and long-term professional growth within a dynamic team.
+                            Strong foundation in business & systems analysis, stakeholder communication, and project documentation. Certified in Big Data (Alibaba Cloud) and UI/UX prototyping (Figma). Seeking a Business Analyst or Systems Analyst role where analytical thinking and cross-functional collaboration drive real business outcomes.
                         </p>
                     </div>
                     <div class="about-skills">
@@ -77,58 +85,85 @@
         <!-- RESUME SECTION -->
         <section id="resume" class="resume-section">
             <div class="container fade-in-up">
-                <div class="about-grid"> <!-- Reusing grid for side-by-side columns on desktop -->
+                <div class="resume-grid"> <!-- Changed to resume-grid for balanced 1fr 1fr layout -->
                     
                     <!-- EXPERIENCE -->
                     <div class="experience-col">
                         <h2 class="section-title" style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 2rem;">Experience</h2>
                         <div class="timeline" style="margin-top: 0;">
+                            
                             <div class="timeline-item">
-                                <div class="timeline-date">2024 - Present</div>
+                                <div class="timeline-date">Feb 2025 - Feb 2026</div>
                                 <div class="timeline-content">
-                                    <h3>Live Stream Coordinator</h3>
-                                    <p>Managing live broadcast of church services and events, ensuring high-quality video and audio streaming by setting up AV equipment and coordinating with media teams.</p>
+                                    <h3>PT Japfa Comfeed Indonesia</h3>
+                                    <h4 style="color: var(--accent-color); margin: 0.5rem 0 1rem; font-family: var(--font-heading);">Business Analyst & PM</h4>
+                                    <p>Spearheaded AI-powered HR solutions and managed nationwide PDP compliance for 35,000+ employees.</p>
+                                </div>
+                            </div>
+
+                            <div class="timeline-item">
+                                <div class="timeline-date">Nov 2022 - Mar 2024</div>
+                                <div class="timeline-content">
+                                    <h3>Teach For Indonesia</h3>
+                                    <h4 style="color: var(--accent-color); margin: 0.5rem 0 1rem; font-family: var(--font-heading);">Community Volunteer</h4>
+                                    <p>Led educational & social awareness campaigns across multiple schools in Jakarta & Bekasi.</p>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- EDUCATION & CERTIFICATIONS -->
+                    <div class="education-col">
+                        <h2 class="section-title" style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 2rem;">Education</h2>
+                        <div class="timeline" style="margin-top: 0;">
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-date">2022 - 2026</div>
+                                <div class="timeline-content">
+                                    <h3>Bina Nusantara University</h3>
+                                    <p>Bachelor of Business Information Technology, School of Information Systems | Jakarta, Indonesia.</p>
+                                </div>
+                            </div>
+                        </div>
+                            
+                        <h2 class="section-title" style="font-size: clamp(2rem, 4vw, 2.5rem); margin: 3rem 0 2rem;">Certifications & Awards</h2>
+                            
+                        <div class="timeline" style="margin-top: 0;">
+                            <div class="timeline-item">
+                                <div class="timeline-date">Dec 2025</div>
+                                <div class="timeline-content">
+                                    <h3>FINEX Best Presenter</h3>
+                                    <p>The 1st International Conference on Fostering Innovation and Excellence in Technology and Entrepreneurship.</p>
                                 </div>
                             </div>
                             <div class="timeline-item">
                                 <div class="timeline-date">Aug 2024</div>
                                 <div class="timeline-content">
-                                    <h3>Big Data Certification, Alibaba Cloud</h3>
-                                    <p>Earned ACA Big Data Certification. Deepened knowledge in Hadoop, Spark, Flink, and data visualization using Quick BI.</p>
+                                    <h3>ACA Big Data | Alibaba Cloud</h3>
+                                    <p>Big Data Expert proficient in Hadoop, Spark, and Flink.</p>
                                 </div>
                             </div>
                             <div class="timeline-item">
                                 <div class="timeline-date">Jun 2024</div>
                                 <div class="timeline-content">
-                                    <h3>Mastering Prototyping in Figma</h3>
-                                    <p>Developed strong proficiency in high-fidelity prototyping, auto-layout, and interactive user flows for user-centered design processes.</p>
+                                    <h3>Figma Prototyping</h3>
+                                    <p>UI/UX Specialist proficient in Figma advanced workflows.</p>
                                 </div>
                             </div>
-                        </div>
-                    </div>
 
-                    <!-- EDUCATION -->
-                    <div class="education-col">
-                        <h2 class="section-title" style="font-size: clamp(2rem, 4vw, 2.5rem); margin-bottom: 2rem;">Education</h2>
-                        <div class="timeline" style="margin-top: 0;">
-                            <div class="timeline-item">
-                                <div class="timeline-date">2022 - Present</div>
-                                <div class="timeline-content">
-                                    <h3>Bina Nusantara University</h3>
-                                    <p>Bachelor's Degree in Business Information Technology, School of Information Systems.</p>
-                                </div>
-                            </div>
-                            <div class="timeline-item">
-                                <div class="timeline-date">2019 - 2022</div>
-                                <div class="timeline-content">
-                                    <h3>SMAK Penabur Harapan Indah</h3>
-                                    <p>High School Degree, Majoring in Social Studies.</p>
-                                </div>
-                            </div>
                         </div>
                     </div>
 
                 </div>
+
+                <!-- Minimalist CV Button -->
+                <div style="text-align: center; margin-top: 4rem;">
+                    <a href="https://drive.google.com/file/d/1x_YksdqJ-KVREefAbeUhtN-B5HD6H0ku/view?usp=sharing" target="_blank" class="btn btn-primary" style="display: inline-block;">
+                        Download Full Resume
+                    </a>
+                </div>
+
             </div>
         </section>
 
@@ -138,41 +173,65 @@
                 <h2 class="section-title">Selected Works</h2>
                 <div class="project-grid">
                     
-                    <div class="project-card">
+                    <a href="project.html?id=pdp" class="project-card">
                         <div class="project-tag">Business Analysis</div>
                         <h3>Personal Data Protection (PDP)</h3>
-                        <p>Managed employee consent for personal data processing in compliance with regulations. Created clear process flows balancing compliance with usability.</p>
-                    </div>
+                        <p>Managed employee consent for personal data processing in compliance with regulations.</p>
+                    </a>
 
-                    <div class="project-card">
-                        <div class="project-tag">Database & Java</div>
-                        <h3>Clminton Database Design</h3>
-                        <p>Integrated SQL, Java, and JavaFX to create an efficient data management platform with user authentication, CRUD, and reporting capabilities.</p>
-                    </div>
-
-                    <div class="project-card">
-                        <div class="project-tag">Machine Learning</div>
-                        <h3>Face Mask Object Detection</h3>
-                        <p>Developed a real-time mask usage identification model using YOLOv8 architecture on Google Colab for public health and security monitoring.</p>
-                    </div>
-
-                    <div class="project-card">
+                    <a href="project.html?id=workday" class="project-card">
                         <div class="project-tag">System Integration</div>
                         <h3>Workday Business Analyst</h3>
-                        <p>Optimized HR processes through the Workday system. Translated operational needs into practical system solutions to improve data accuracy.</p>
-                    </div>
+                        <p>Optimized HR processes through the Workday system to improve efficiency.</p>
+                    </a>
 
-                    <div class="project-card">
+                    <a href="project.html?id=robotics" class="project-card">
+                        <div class="project-tag">Research</div>
+                        <h3>Paper - Robotics and Automation</h3>
+                        <p>Explores Robotics and Automation in the Hospitality Industry.</p>
+                    </a>
+
+                    <a href="project.html?id=clminton" class="project-card">
+                        <div class="project-tag">Database & Java</div>
+                        <h3>Clminton Database Design</h3>
+                        <p>Integrated SQL, Java, and JavaFX to create an efficient data management platform.</p>
+                    </a>
+
+                    <a href="project.html?id=nusameta" class="project-card">
+                        <div class="project-tag">Game Project - Metaverse</div>
+                        <h3>NusaMeta</h3>
+                        <p>Seeker is an innovative mobile app my team and I designed that combines audio and visual recognition.</p>
+                    </a>
+
+                    <a href="project.html?id=facemask" class="project-card">
+                        <div class="project-tag">Machine Learning</div>
+                        <h3>Face Mask Object Detection</h3>
+                        <p>Developed a real-time mask usage identification model using YOLOv8 architecture.</p>
+                    </a>
+
+                    <a href="project.html?id=starnest" class="project-card">
+                        <div class="project-tag">Study Cases</div>
+                        <h3>Incubator Business Platform</h3>
+                        <p>Starnest is an incubator application designed for small businesses.</p>
+                    </a>
+
+                    <a href="project.html?id=mangkas" class="project-card">
+                        <div class="project-tag">System Design</div>
+                        <h3>Mangkas Barbershop</h3>
+                        <p>System analysis and design for Mangkas Barbershop modernization.</p>
+                    </a>
+
+                    <a href="project.html?id=seeker" class="project-card">
                         <div class="project-tag">UI/UX Design</div>
-                        <h3>Seeker Mobile App</h3>
-                        <p>Designed a minimalistic mobile app combining audio/visual recognition with e-commerce integration to provide seamless product discovery.</p>
-                    </div>
+                        <h3>UI/UX Seeker App</h3>
+                        <p>Designed a minimalistic mobile app combining audio/visual recognition.</p>
+                    </a>
 
-                    <div class="project-card">
+                    <a href="project.html?id=music-streaming" class="project-card">
                         <div class="project-tag">Database Design</div>
                         <h3>Music Streaming Database</h3>
-                        <p>Designed a robust database schema (Albums, Songs, Subscriptions) and ER diagrams for a Spotify-inspired music streaming platform.</p>
-                    </div>
+                        <p>Designed a robust database schema for a Spotify-inspired music platform.</p>
+                    </a>
 
                 </div>
             </div>
@@ -190,7 +249,7 @@
                 </div>
 
                 <div class="social-links justify-center">
-                    <a href="https://drive.google.com/file/d/1ioLAIRuXUqw97aoG_SVGAd4jC6LUIJSL/view?usp=sharing" target="_blank" class="btn btn-secondary">Download Resume</a>
+                    <a href="https://drive.google.com/file/d/1x_YksdqJ-KVREefAbeUhtN-B5HD6H0ku/view?usp=sharing" target="_blank" class="btn btn-secondary">Download Resume</a>
                     <a href="https://www.linkedin.com/in/daniel-baringin-pardede/" target="_blank" class="btn btn-secondary">LinkedIn Profile</a>
                 </div>
             </div>

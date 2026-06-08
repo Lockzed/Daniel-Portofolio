@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Detail | Daniel Pardede</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-detail-section {
+            padding-top: 150px;
+            min-height: 100vh;
+        }
+        .back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--text-color);
+            text-decoration: none;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            margin-bottom: 2rem;
+            transition: color 0.3s ease;
+        }
+        .back-btn:hover {
+            color: var(--accent-color);
+        }
+        .project-image {
+            width: 100%;
+            height: auto;
+            border: 1px solid var(--border-color);
+            box-shadow: 10px 10px 0px 0px rgba(0,0,0,0.2);
+            margin: 3rem 0;
+            background-color: var(--card-bg);
+            /* Fallback style for broken images so it still looks like a container */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-muted);
+            font-family: var(--font-heading);
+        }
+        [data-theme="light"] .project-image {
+            box-shadow: 10px 10px 0px 0px rgba(0,0,0,0.05);
+        }
+        .project-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        .error-msg {
+            color: var(--accent-color);
+            font-size: 2rem;
+            margin-top: 5rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav class="container nav-wrapper">
+            <div class="logo">Daniel.</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+                <span class="icon">🌞</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="project-detail-section">
+            <div class="container fade-in-up" id="project-container">
+                <!-- Content will be injected here via JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Daniel Pardede. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="projects.js"></script>
+    <script>
+        // Tema Toggle (Dark / Light Mode)
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const body = document.body;
+        const icon = themeToggleBtn.querySelector('.icon');
+
+        const currentTheme = localStorage.getItem('theme');
+        if (currentTheme) {
+            body.setAttribute('data-theme', currentTheme);
+            if (currentTheme === 'light') {
+                icon.innerText = '🌙';
+            }
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            if (body.getAttribute('data-theme') === 'light') {
+                body.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'dark');
+                icon.innerText = '🌞';
+            } else {
+                body.setAttribute('data-theme', 'light');
+                localStorage.setItem('theme', 'light');
+                icon.innerText = '🌙';
+            }
+        });
+
+        // Load Project Data
+        const urlParams = new URLSearchParams(window.location.search);
+        const projectId = urlParams.get('id');
+        const container = document.getElementById('project-container');
+
+        if (projectId && projectsData[projectId]) {
+            const project = projectsData[projectId];
+            
+            let docButtonHtml = '';
+            if (project.docLink) {
+                docButtonHtml = `<a href="${project.docLink}" target="_blank" class="btn btn-primary">View Documentation</a>`;
+            }
+
+            container.innerHTML = `
+                <a href="index.html#projects" class="back-btn">← Back to Projects</a>
+                <p class="hero-tag">${project.tag}</p>
+                <h1 class="huge-text" style="font-size: clamp(2.5rem, 6vw, 5rem); margin-bottom: 1rem;">${project.title}</h1>
+                
+                <img src="${project.image}" alt="${project.title} Screenshot" class="project-image" onerror="this.outerHTML='<div class=\\'project-image\\'>[Gambar belum tersedia. Silakan upload ${project.image} ke folder assets]</div>'">
+                
+                <div class="about-grid" style="margin-top: 3rem; grid-template-columns: 1fr;">
+                    <div class="about-text-area">
+                        <p class="about-desc" style="font-size: 1.25rem;">${project.longDesc}</p>
+                        <div style="margin-top: 3rem;">
+                            ${docButtonHtml}
+                        </div>
+                    </div>
+                </div>
+            `;
+        } else {
+            container.innerHTML = `
+                <a href="index.html#projects" class="back-btn">← Back to Home</a>
+                <h1 class="error-msg">Project Not Found.</h1>
+                <p>Sorry, the project you are looking for does not exist.</p>
+            `;
+        }
+
+        // Animation
+        document.querySelectorAll('.fade-in-up').forEach((el) => {
+            el.classList.add('visible'); // Show immediately for this page
+        });
+    </script>
+</body>
+</html>

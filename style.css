@@ -272,6 +272,12 @@ section {
     gap: 4rem;
 }
 
+.resume-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem;
+}
+
 .about-desc {
     font-size: clamp(1.2rem, 2vw, 1.8rem);
     line-height: 1.5;
@@ -355,6 +361,8 @@ section {
     font-size: 1rem;
 }
 
+
+
 /* =========================================
    8. PROJECTS SECTION
    ========================================= */
@@ -372,6 +380,9 @@ section {
     transition: all 0.4s ease;
     cursor: pointer;
     box-shadow: 10px 10px 0px 0px rgba(0,0,0,0.2); /* Brutalist shadow */
+    text-decoration: none;
+    color: inherit;
+    display: block;
 }
 
 [data-theme="light"] .project-card {
@@ -497,8 +508,17 @@ footer {
         display: flex;
     }
     
+    .hero-grid {
+        grid-template-columns: 3fr 2fr;
+    }
+
     .about-grid {
         grid-template-columns: 3fr 2fr;
+    }
+    
+    .resume-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 6rem;
     }
     
     .project-grid {
